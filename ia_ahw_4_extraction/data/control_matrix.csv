@@ -1,0 +1,36 @@
+﻿control_id,control,definition,nearest_protocol_domain,NIST,NIST_note,JC-CHAI+Duke,JC-CHAI+Duke_note,FUTURE-AI,FUTURE-AI_note,families_primary,families_incl_weak_or_developer
+C01,AI system inventory / registry,"A maintained list or registry of AI tools in use, with basic descriptive information.",AI system inventory,1,,1,,0,,2,2
+C02,Governance structure and policies,"A formal governance body and written policies/procedures for AI selection, use and oversight.",Accountability and responsible ownership,1,,1,,1,,3,3
+C03,Named accountability and roles,"Roles, responsibilities and a designated accountable person or team are assigned and documented.",Accountability and responsible ownership,1,,1,,1,,3,3
+C04,Leadership / board reporting,"Executive leadership or the governing board is responsible for, or regularly updated on, AI use and outcomes.",Accountability and responsible ownership,1,,1,,0,,2,2
+C05,Intended use and context defined,"The intended purpose, users and setting of the tool are defined and documented.",Intended use,1,,1,,0,developer-only,2,3
+C06,Risk identification and assessment,"Risks and potential harms of a tool are identified, categorised and documented.",Risk thresholds,1,,1,,0,developer-only,2,3
+C07,Pre-deployment evaluation,Performance and reliability are evaluated before deployment (by the organisation or from vendor evidence it requests).,Predeployment evaluation; Validity,1,,1,,0,developer-only,2,3
+C08,Local clinical validation,The tool is tested or validated on local data or in the local deployment setting.,Local clinical validation,1,,1,,1,,3,3
+C09,Fairness and subgroup performance,Bias is assessed and performance is examined across patient subgroups.,Fairness and subgroup performance,1,,1,,1,,3,3
+C10,Clinical safety and effectiveness evaluation,"Clinical utility, outcomes and safety of the tool are evaluated.",Effectiveness; Appropriateness,1,,1,,1,,3,3
+C11,Human oversight and human-AI roles,"Human review, override and defined human-AI roles are established.",Human oversight,1,,1,,1,,3,3
+C12,Transparency and documentation for users,"Documentation of how the tool works, its limits and how outputs should be used is available to staff.",Transparency,1,,1,,1,,3,3
+C13,Patient notification and communication,"Patients are told when AI affects their care, or AI use is disclosed to patients or the public.",Patient communication,0,weak-only,1,,0,weak-only,1,3
+C14,User education and training,Users receive education or role-specific training on the tools and policies.,User education,1,,1,,0,developer-only,2,3
+C15,Data governance and quality control,"Data use is governed (agreements, minimisation) and data/input/output quality is controlled.",Data governance,1,,1,,1,,3,3
+C16,Privacy protection,Patient privacy is protected in AI use.,Privacy,1,,1,,1,,3,3
+C17,Security and resilience,AI tools and their data are protected against unauthorised access and attack.,Security,1,,1,,1,,3,3
+C18,Third-party / vendor management,"Vendor and third-party AI risks are addressed in procurement, contracts and ongoing oversight.",Accountability and responsible ownership,1,,1,,0,,2,2
+C19,Post-deployment performance monitoring,Tool performance is monitored after deployment.,Performance monitoring,1,,1,,1,,3,3
+C20,Data / model drift detection,"Changes in data, concept or model behaviour over time are identified.",Data/model drift,1,,0,weak-only,1,,2,3
+C21,Incident detection and reporting,"Errors, adverse events or issues are identified and recorded or reported.",Incident detection,1,,1,,1,,3,3
+C22,Incident escalation and communication,"Incidents are communicated to leadership, vendors or affected parties.",Incident escalation,1,,1,,0,weak-only,2,3
+C23,Corrective action and risk mitigation,Identified risks or problems are addressed with defined responses.,Corrective action,1,,0,weak-only,1,,2,3
+C24,Periodic reassessment and review,"Policies, tools and risk processes are reviewed on a planned schedule.",Periodic reassessment,1,,1,,1,,3,3
+C25,Change and update management,"Model changes, updates and organisational change are managed.",Change management,1,,1,,1,,3,3
+C26,"Suspension, override and decommissioning","Processes to disengage, override, retire or decommission tools exist.",Suspension and decommissioning,1,,1,,0,weak-only,2,3
+C27,Stakeholder engagement and feedback,"Interdisciplinary, user or affected-community input is sought and used.",Accountability and responsible ownership,1,,1,,1,,3,3
+C28,Legal and regulatory compliance,Applicable legal and regulatory requirements are identified and met.,Accountability and responsible ownership,1,,1,,1,,3,3
+C29,Usability and workflow evaluation,Fit with the clinical workflow and user experience is evaluated.,Appropriateness,0,weak-only,1,,1,,2,3
+C30,Usage logging and traceability,"Tool use, outputs and issues are logged for audit.",Performance monitoring,0,,0,,1,,1,1
+C31,Ethical and societal impact assessment,Ethical issues and wider impacts on individuals and communities are considered.,Risk thresholds,1,,0,weak-only,1,,2,3
+C32,Risk tolerance and go/no-go criteria,"Risk tolerance, acceptance thresholds or proceed/stop criteria are defined.",Risk thresholds,1,,1,,0,,2,2
+C33,Resourcing and sustainability,Resources and support are planned to sustain the tool.,Accountability and responsible ownership,1,,1,,0,,2,2
+C34,Independent or staged review,"Review by people independent of the builders, or staged review checkpoints before progression.",Predeployment evaluation,1,,1,,0,,2,2
+C35,Use-case justification (need and benefit vs alternatives),The need for and expected benefit of an AI tool is examined against current practice or non-AI alternatives before adoption.,Appropriateness,1,,1,,1,,3,3

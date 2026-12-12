@@ -1,0 +1,77 @@
+CODING INSTRUCTIONS (for the researcher and for the independent second coder)
+
+Nothing here is a test of you; disagreements between coders are information. Code from the definitions and the text only.
+Do not open the data/ folder while coding, and do not discuss codes with the other coder until both are done.
+
+Files (in recode/blank/):
+  coverage_recode.csv            35 controls. Code each 0, 1 or 2 from cms_text_to_code_against.txt.
+  cms_text_to_code_against.txt   the CMS text to code against for sheets 1 and 3 (verbatim).
+  framework_cell_recode.csv      24 control/framework cells, searched in the framework PDFs in frameworks/raw/.
+  requirement_coding.csv         25 CMS requirement rows (sheet 3).
+  requirement_reference_text.txt proposed-rule passage and the two MIPS verification regulations (for sheet 3).
+
+Where to save (copy the blank file, keep the SAME file name, do not edit the blank/ copies):
+  researcher:            recode/completed/
+  independent coder:     recode/second_coder/
+If you use Excel, save with File > Save As > CSV UTF-8 (Comma delimited), then close Excel.
+Change only the coding columns. Do not edit recode_id or the other given columns.
+
+Sheet 1 rule:
+  2 = every element of the control's definition is named in the CMS text. A requirement that policies must guide or
+      incorporate the topic counts as naming it.
+  1 = some elements, or only the general concept, are named.
+  0 = nothing in the CMS text names it. (Absence means only 'not identified in this corpus'.)
+  If two careful readers could differ, put 'yes' in ambiguous_yes_no and give the other defensible code.
+  Use only the CMS text file. Do not use outside knowledge of the program.
+  Code only text about IA_AHW_4 ("Clinician Use of Artificial Intelligence (AI) to Improve Patient Care"). The first
+  final-rule passage in section B (FINAL-P0041) also describes five other new activities (IA_CC_20, IA_CC_21, IA_AHW_2,
+  IA_AHW_3 and IA_AHW_5). Their wording about monitoring, root-cause analyses, corrective actions, training and
+  regular reassessment does not apply to IA_AHW_4; use only the paragraph that begins "The fifth new activity, IA_AHW_4".
+  The same caution applies to sheet 3.
+
+Sheet 2 rule:
+  1 = the source family (any listed document) recommends or requires the control for the organization that deploys or uses
+      AI in care (a strong recommendation; a passing mention, example or rationale-only mention is 0).
+      Recommendations addressed only to AI developers are 0.
+  0 = no such recommendation found in the listed documents.
+  Give the quote and where you found it (PDF page number) for every 1. For a 0, write what you searched for.
+  Search the framework PDFs in frameworks/raw/ (Ctrl+F; a phrase broken across a line or hyphen may not be found,
+  so also try a shorter phrase). The documents_in_this_family column lists each document by name; ignore the
+  .txt path shown there and open the PDF of the same document instead:
+    NIST          NIST AI RMF 1.0: frameworks/raw/F01_nist_ai_rmf_1_0.pdf
+    NIST          NIST AI RMF Playbook: frameworks/raw/F02_nist_playbook.pdf
+    JC-CHAI+Duke  Joint Commission + CHAI RUAIH guidance: frameworks/raw/F04_jc_chai_ruaih.pdf
+    FUTURE-AI     FUTURE-AI (BMJ 2025;388:e081554): frameworks/raw/F05_future_ai_bmj.pdf
+    JC-CHAI+Duke  Duke ABCDS Implementation Guide (JAMIA 2024): frameworks/raw/F07_duke_jamia_pmc.pdf
+
+Sheet 3 rules (requirement_coding.csv). Each row is one CMS requirement; cms_text_verbatim is the sentence, and
+this_row_is_about names the part of that sentence the row covers (several rows can share one sentence).
+Code what the CMS text itself says. Do not add what a sensible organization would do.
+  Operational specificity: 1 if the text states the element for this row, otherwise 0.
+    who_acts_1_0              who must do it (e.g. 'participating clinicians and organizations')
+    action_1_0                what must be done (e.g. establish, maintain, guide, incorporate)
+    object_1_0                what it is done to or about (e.g. policies and procedures, AI-enabled tools)
+    criteria_or_method_1_0    how, or by what criteria (e.g. 'fairness ... as foundational criteria')
+    timing_or_frequency_1_0   when or how often (e.g. annually, before deployment, continuous 90 days)
+    threshold_or_measure_1_0  a level, number or measure that must be met
+  evidence_level: the kind of evidence the text implies would show compliance with this row. One of:
+    none     no evidence implied
+    policy   a document exists (a policy or procedure)
+    process  records that a process was carried out (e.g. evaluation or monitoring records)
+    outcome  results or measures (e.g. performance results, error rates)
+    trace    system logs or audit trails
+  auditability_0_1_2_3: what an outside checker could verify from the text.
+    0 not checkable          too vague to verify (e.g. 'responsible and transparent use')
+    1 existence checkable    a policy, procedure or attestation exists, but the text does not say what it must contain
+    2 content checkable      the text says what the policy or artifact must contain or address
+    3 performance checkable  the text gives a measurable action, frequency, threshold, or documented result
+  verification_mechanism_named: the mechanism THIS CMS text names for this row, one of none, attestation,
+    documentation, audit, other. The general MIPS rules in requirement_reference_text.txt (attestation, certification,
+    6-year retention, audit on request) apply to every activity; do not repeat them here unless this text names them.
+  burden_type: what the row asks an organization to produce or do, one of
+    one-time    create something once (e.g. establish a policy)
+    recurring   keep doing or updating something (e.g. maintain, monitor)
+    none        the row is a criterion or quality of something else and asks for no separate artifact or process
+  note: optional; give the words you relied on when the choice was hard.
+
+When both coders are done run:  python src/score_recode.py

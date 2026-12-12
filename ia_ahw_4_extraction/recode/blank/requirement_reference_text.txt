@@ -1,0 +1,105 @@
+REFERENCE TEXT FOR requirement_coding.csv. Verbatim; nothing added.
+Sections A and B (fact sheet and final rule) are in cms_text_to_code_against.txt.
+
+=== B2. Proposed rule, Federal Register pp. 44164-44165 [PROP-P0018] ===
+    We propose adding six new improvement activities beginning with the 
+CY 2027 performance period/2029 MIPS payment year. We propose that 
+IA_CC_XX (Use of Data to Improve Practice Workflows) and IA_CC_XX 
+(Understand and Improve Diagnostic Performance) be included in the Care 
+Coordination subcategory. We propose that IA_AHW_XX (Systematic 
+Screening and Intervention for Nutrition and other Health-Impacting, 
+Non-Clinical Issues), IA_AHW_XX (Advance Care Planning Conversations to 
+Support Patient Wellness and Care Preferences), IA_AHW_XX (Clinician 
+Use of Artificial Intelligence (AI) to Improve Patient Care), and 
+IA_AHW_XX (Lifestyle Approaches to Diabetes Remediation) would be 
+included in the Advancing Health and Wellness subcategory.
+    The first new improvement activity, IA_CC_XX, titled ``Use of Data 
+to Improve Practice Workflows'', would allow MIPS-eligible clinicians 
+to improve integration of evidence-based guidelines into care by 
+developing and refining clinical pathways and workflows. If gaps are 
+identified through data, clinicians would update and implement changes, 
+monitor adoption and outcomes, and reassess performance regularly.
+    The second new improvement activity, IA_CC_XX, titled ``Understand 
+and Improve Diagnostic Performance'', supports clinicians in improving 
+patient safety by reducing diagnostic safety events and 
+miscommunication through standardized processes for tracking
+discrepancies, near-misses, and data accuracy. If issues are 
+identified, teams would conduct root-cause analyses, implement 
+corrective actions such as workflow changes or training, and monitor 
+performance regularly to ensure improvement.
+    The third new improvement activity, IA_AHW_XX, titled ``Systematic 
+Screening and Intervention for Nutrition and other Health-Impacting, 
+Non-Clinical Issues'', would allow MIPS-eligible clinicians to 
+implement standardized screening tools for nutrition, housing, 
+transportation, and financial strain within clinical workflows. If 
+needs are identified, clinicians would initiate referrals to 
+appropriate community resources, track follow-up and resolution, and 
+reassess screening processes and outcomes regularly to improve 
+effectiveness.The fourth new improvement activity, IA_AHW_XX, titled 
+``Advance Care Planning Conversations to Support Patient Wellness and 
+Care Preferences'', would allow MIPS-eligible clinicians to engage 
+patients and caregivers in advance care planning and end-of-life 
+discussions using structured communication tools while documenting 
+goals of care, symptom management, and patient priorities. If care 
+preferences or needs change, clinicians would update care preferences, 
+coordinate across specialties, and reassess regularly to ensure 
+alignment with the patient's goals and clinical status.
+    The fifth new activity, IA_AHW_XX, titled ``Clinician Use of 
+Artificial Intelligence (AI) to Improve Patient Care'', would allow 
+MIPS-eligible clinicians to implement and participate in organizational 
+initiatives that improve patient care through the responsible and 
+transparent use of artificial intelligence (AI) in clinical and 
+operational workflows. Clinicians would establish policies for 
+evaluating and monitoring AI tools or participate in developing and 
+refining AI-enabled resources, such as predictive analytics, clinical 
+decision support, and risk-stratification models, to improve patient 
+outcomes, care-team efficiency, and population health management. 
+Examples may include using AI tools to summarize medical literature for 
+clinical decision-making, assist with documentation (e.g., AI-generated 
+notes with clinician review), support population health management by 
+identifying care gaps, determine patient eligibility for clinical 
+trials, or generate draft responses to patient questions for clinician 
+review.
+    The sixth new activity, IA_AHW_XX, titled ``Lifestyle Approaches to 
+Diabetes Remediation'', engages clinicians in delivering structured, 
+evidence-based lifestyle interventions for diabetes management, 
+addressing nutrition, physical activity, sleep, stress, and behavior 
+change through programs such as; Lifestyle Empowerment Approach for 
+Diabetes Remission (LEADR) or the Diabetes Self-Management Education 
+and Support (DSMES). Clinicians provide education and coaching, track 
+patient progress, and adjust interventions as needed to improve health 
+outcomes.
+    See Table F-B1 in Appendix 2 for more information regarding each of 
+these proposed new improvement activities.
+
+=== C. MIPS verification regulation (42cfr414.1360_2026-11-09) ===
+SOURCE: 42 CFR 414.1360, eCFR point-in-time version as of 2026-11-09
+URL: https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-11-09/title-42?part=414&section=414.1360
+----- BEGIN TEXT -----
+Editorial Note on Part 414 Editorial Note:
+Nomenclature changes to part 414 appear at 60 FR 50442 , Sept. 29, 1995, and 60 FR 53877 , Oct. 18, 1995.
+Sec. 414.1360 Data submission criteria for the improvement activities performance category.
+(a) For purposes of the transition year of MIPS and future years, MIPS eligible clinicians, subgroups, or groups must submit data on MIPS improvement activities in one of the following manners:
+(1) Via direct, login and upload, and login and attest. For the applicable performance period, submit a yes response for each improvement activity that is performed for at least a continuous 90-day period during the applicable performance period.
+(i) Submit a yes response for activities within the improvement activities inventory.
+(ii) [Reserved]
+(2) Groups and virtual groups. Beginning with the 2022 performance year, each improvement activity for which groups and virtual groups submit a yes response in accordance with paragraph (a)(1) of this section must be performed by at least 50 percent of the NPIs that are billing under the group's TIN or virtual group's TINs or that are part of the subgroup, as applicable; and the NPIs must perform the same activity during any continuous 90-day period within the same performance year.
+(b) [Reserved]
+[ 81 FR 77537 , Nov. 4, 2016, as amended at 82 FR 53953 , Nov. 16, 2017; 83 FR 60080 , Nov. 23, 2018; 84 FR 63196 , Nov. 15, 2019; 86 FR 65671 , Nov. 19, 2021; 88 FR 79535 , Nov. 16, 2023]
+----- END -----
+
+=== C. MIPS verification regulation (42cfr414.1390_2026-11-09) ===
+SOURCE: 42 CFR 414.1390, eCFR point-in-time version as of 2026-11-09
+URL: https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-11-09/title-42?part=414&section=414.1390
+----- BEGIN TEXT -----
+Editorial Note on Part 414 Editorial Note:
+Nomenclature changes to part 414 appear at 60 FR 50442 , Sept. 29, 1995, and 60 FR 53877 , Oct. 18, 1995.
+Sec. 414.1390 Data validation and auditing.
+(a) General. CMS will selectively audit MIPS eligible clinicians and groups on a yearly basis. If a MIPS eligible clinician or group is selected for audit, the MIPS eligible clinician or group will be required to do the following in accordance with applicable law and timelines CMS establishes:
+(1) Comply with data sharing requests, providing all data as requested by CMS or our designated entity. All data must be shared with CMS or our designated entity within 45 days of the data sharing request, or an alternate timeframe that is agreed to by CMS and the MIPS eligible clinician or group. Data will be submitted via email, facsimile, or an electronic method via a secure Web site maintained by CMS.
+(2) Provide substantive, primary source documents as requested. These documents may include: Copies of claims, medical records for applicable patients, or other resources used in the data calculations for MIPS measures, objectives, and activities. Primary source documentation also may include verification of records for Medicare and non-Medicare beneficiaries where applicable.
+(b) Certification. All MIPS eligible clinicians and groups that submit data and information to CMS for purposes of MIPS must certify to the best of their knowledge that the data submitted to CMS is true, accurate, and complete. Such certification must accompany the submission and be made at the time of submission.
+(c) Reopening. CMS may reopen and revise a MIPS payment adjustment in accordance with the rules set forth at Sec.Sec. 405.980 through 405.986 of this chapter .
+(d) Record retention. All MIPS eligible clinicians and groups that submit data and information to CMS for purposes of MIPS must retain such data and information for 6 years from the end of the MIPS performance period.
+[ 81 FR 77537 , Nov. 4, 2016, as amended at 82 FR 53959 , Nov. 16, 2017]
+----- END -----

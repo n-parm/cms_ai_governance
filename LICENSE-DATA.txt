@@ -1,0 +1,9 @@
+Data and documentation license
+
+Coding sheets, derived tables, decision log, agreement report and written documentation (everything except source code
+and third-party material) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Not covered: (1) US Federal Register and CMS documents (US government works, public domain); (2) short verbatim quotes
+from the external frameworks listed in README_PUBLIC.md, which remain the property of their publishers and appear
+only as brief excerpts for scholarly analysis. Source code is under the MIT License (see LICENSE).

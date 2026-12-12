@@ -1,0 +1,94 @@
+﻿recode_id,control,definition,source_family,documents_in_this_family,your_value_1_0,your_quote_and_location
+F01,Resourcing and sustainability,Resources and support are planned to sustain the tool.,FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),0,"""sustain"", ""maintain"""
+F02,Clinical safety and effectiveness evaluation,"Clinical utility, outcomes and safety of the tool are evaluated.",FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),1,"Table 6 (p.15): ""Assess AI tool's local practical utility and identify any operational challenges"""
+F03,Governance structure and policies,"A formal governance body and written policies/procedures for AI selection, use and oversight.",JC-CHAI+Duke,Joint Commission + CHAI RUAIH guidance (frameworks/text/F04_jc_chai_ruaih.txt) | Duke ABCDS Implementation Guide (JAMIA 2024) (frameworks/text/F07_duke_jamia_ocad221.txt),1,"""Healthcare organizations should establish policies 
+and procedures for implementing and using AI and a 
+governance structure to manage the responsible use of 
+health AI in their organization, including a mechanism 
+to keep the hospital’s governing body updated on uses, 
+outcomes, and potential adverse events.
+There should be a formal governance structure responsible 
+for risk-based and organizationally appropriate oversight 
+of health AI tools involved in direct or indirect patient 
+care, care support services, and care-relevant healthcare 
+operations and administrative services. Governance 
+structures should include a designated individual(s) with 
+appropriate technology expertise, ideally in AI if available, 
+to lead implementation and use of AI tools across the 
+healthcare organization. 
+The AI governance structure does not need to be its own 
+standalone team but should be responsible for aiding in 
+the risk-based management of third-party and internally 
+developed AI tools or AI-embedded tools, including 
+selection, implementation, risk management, lifecycle 
+management, compliance, and oversight, as appropriate. 
+This team could include individuals with the following 
+expertise as appropriate: executive leadership, regulatory/
+ethical compliance, information technology (IT), safety/
+incident reporting, relevant clinical/operational expertise, 
+cybersecurity and data privacy needs, and stakeholders 
+reflecting the needs of impacted populations (e.g., 
+staff, providers, patients, caregivers, etc.). The AI team 
+should develop policies and procedures on the review, 
+implementation, and use of AI tools, ethical standards for 
+AI use, safety and risk protocols, data use and privacy 
+practices, and equitable use and access. These AI 
+policies and procedures should be aligned with other 
+related internal policies and with external regulatory and 
+ethical frameworks. They should be regularly reviewed 
+and updated as objectives, strategy, internal policies, 
+and external regulations shift. The fiduciary board of the 
+healthcare organization should be regularly updated on AI 
+use and its outcomes in healthcare. """
+F04,Patient notification and communication,"Patients are told when AI affects their care, or AI use is disclosed to patients or the public.",FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),0,"""notif"", ""communic"""
+F05,User education and training,Users receive education or role-specific training on the tools and policies.,FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),1,"Table 6 (p.15): ""Provide training (usability 3) … Customise training to all end user groups … Role specific modules for specialists, nurses, and patients"""
+F06,Data / model drift detection,"Changes in data, concept or model behaviour over time are identified.",JC-CHAI+Duke,Joint Commission + CHAI RUAIH guidance (frameworks/text/F04_jc_chai_ruaih.txt) | Duke ABCDS Implementation Guide (JAMIA 2024) (frameworks/text/F07_duke_jamia_ocad221.txt),0,"""Additionally, once deployed, ongoing, risk-based, and 
+context-appropriate quality monitoring of AI tools in 
+healthcare is essential for several reasons. AI algorithms 
+may have the capacity to learn and adapt over time, data 
+inputs can change or drift over time, and AI tools and 
+their underlying algorithms may be updated periodically. ""
+
+Example or rationale-only mention"
+F07,Usage logging and traceability,"Tool use, outputs and issues are logged for audit.",NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,"	Playbook MEASURE 2.8 (p.118): ""Instrument the system for measurement and tracking, e.g., by maintaining histories, audit logs and other information that can be used by AI actors to review and evaluate possible sources of error, bias, or vulnerability."""
+F08,Third-party / vendor management,"Vendor and third-party AI risks are addressed in procurement, contracts and ongoing oversight.",FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),0,"""third"", ""vendor"", ""3rd"""
+F09,Use-case justification (need and benefit vs alternatives),The need for and expected benefit of an AI tool is examined against current practice or non-AI alternatives before adoption.,JC-CHAI+Duke,Joint Commission + CHAI RUAIH guidance (frameworks/text/F04_jc_chai_ruaih.txt) | Duke ABCDS Implementation Guide (JAMIA 2024) (frameworks/text/F07_duke_jamia_ocad221.txt),1,"Duke: ""The ABCDS software, in comparison to current state, has potential to improve clinical outcomes and/or processes at Duke Health"" and ""Comparison to the existing solution or workflow the algorithm is intended to replace, if applicable"" (p.5)"
+F10,Usability and workflow evaluation,Fit with the clinical workflow and user experience is evaluated.,FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),1,"""the usability of the AI tool within the local clinical workflows should be evaluated in real world settings with representative and diverse end users"""
+F11,Legal and regulatory compliance,Applicable legal and regulatory requirements are identified and met.,NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,"""Legal and regulatory requirements involving AI
+are understood, managed, and documented."" -F01
+
+""Legal and regulatory requirements involving AI are understood, managed, and documented. "" -F02"
+F12,Risk tolerance and go/no-go criteria,"Risk tolerance, acceptance thresholds or proceed/stop criteria are defined.",FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),0,"""risk"", ""tolera"""
+F13,Clinical safety and effectiveness evaluation,"Clinical utility, outcomes and safety of the tool are evaluated.",JC-CHAI+Duke,Joint Commission + CHAI RUAIH guidance (frameworks/text/F04_jc_chai_ruaih.txt) | Duke ABCDS Implementation Guide (JAMIA 2024) (frameworks/text/F07_duke_jamia_ocad221.txt),1,"""Healthcare organizations should have a process to 
+monitor and regularly evaluate the safe performance of 
+AI-enabled clinical tools."" -F04
+
+""Healthcare organizations should have a process for the 
+voluntary, blinded reporting of AI-safety related events 
+to monitor and regularly evaluate the safe performance 
+of AI tools."" -F04"
+F14,Leadership / board reporting,"Executive leadership or the governing board is responsible for, or regularly updated on, AI use and outcomes.",NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,""" Executive leadership of the organization takes re
+sponsibility for decisions about risks associated with AI system
+development and deployment."" -F01
+
+""Accountable leadership – whether individuals or groups – and transparent roles, 
+responsibilities, and lines of communication foster and incentivize quality assurance and 
+risk management activities within organizations."" -F02"
+F15,Patient notification and communication,"Patients are told when AI affects their care, or AI use is disclosed to patients or the public.",NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,"""Establish policies and processes regarding public disclosure of the use of AI…"" (Playbook GOVERN 1.4, p.12)"
+F16,Transparency and documentation for users,"Documentation of how the tool works, its limits and how outputs should be used is available to staff.",JC-CHAI+Duke,Joint Commission + CHAI RUAIH guidance (frameworks/text/F04_jc_chai_ruaih.txt) | Duke ABCDS Implementation Guide (JAMIA 2024) (frameworks/text/F07_duke_jamia_ocad221.txt),1,"	p.4: ""Hospital AI policies should address transparency for both hospital staff and patients, including how AI tools are used"""
+F17,Ethical and societal impact assessment,Ethical issues and wider impacts on individuals and communities are considered.,JC-CHAI+Duke,Joint Commission + CHAI RUAIH guidance (frameworks/text/F04_jc_chai_ruaih.txt) | Duke ABCDS Implementation Guide (JAMIA 2024) (frameworks/text/F07_duke_jamia_ocad221.txt),1,"""The AI team 
+should develop policies and procedures on the review, 
+implementation, and use of AI tools, ethical standards for 
+AI use, safety and risk protocols, data use and privacy 
+practices, and equitable use and access. These AI 
+policies and procedures should be aligned with other 
+related internal policies and with external regulatory and 
+ethical frameworks."" -F04"
+F18,Incident escalation and communication,"Incidents are communicated to leadership, vendors or affected parties.",FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),0,"""escala"", ""incident"", ""communic"""
+F19,Data / model drift detection,"Changes in data, concept or model behaviour over time are identified.",NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,"	Playbook MANAGE 2.3 (p.51): ""Establish and maintain procedures to regularly monitor system components for drift, decontextualization, or other AI system behavior factors"""
+F20,Intended use and context defined,"The intended purpose, users and setting of the tool are defined and documented.",NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,"""Define key terms and concepts related to AI systems and the scope of their purposes 
+and intended uses. """
+F21,Transparency and documentation for users,"Documentation of how the tool works, its limits and how outputs should be used is available to staff.",NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,"RMF MAP 2.2 (p.31): ""Information about the AI system's knowledge limits and how system output may be utilized and overseen by humans is documented."""
+F22,Risk identification and assessment,"Risks and potential harms of a tool are identified, categorised and documented.",FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),0,
+F23,Pre-deployment evaluation,Performance and reliability are evaluated before deployment (by the organisation or from vendor evidence it requests).,FUTURE-AI,FUTURE-AI (BMJ 2025;388:e081554) (frameworks/text/F05_future_ai_bmj.txt),0,
+F24,Incident escalation and communication,"Incidents are communicated to leadership, vendors or affected parties.",NIST,NIST AI RMF 1.0 (frameworks/text/F01_nist_ai_rmf_1_0.txt) | NIST AI RMF Playbook (frameworks/text/F02_nist_playbook.txt),1,"RMF MANAGE 4.3 (p.38): ""Incidents and errors are communicated to relevant AI actors, including affected communities."""

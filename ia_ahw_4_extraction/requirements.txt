@@ -1,0 +1,4 @@
+# Standard library only, except two extraction steps that read PDFs:
+#   src/extract_fact_sheet.py and src/extract_framework_text.py need pypdf.
+# Developed and tested with Python 3.14 on Windows (should run on Python >= 3.10).
+pypdf

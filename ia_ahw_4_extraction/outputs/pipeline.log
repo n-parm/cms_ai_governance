@@ -1,0 +1,4 @@
+INFO pipeline: CMS_1848_P: coverage check passed (every seed block lies inside a candidate passage)
+INFO pipeline: CMS_1848_P: 1271 hits, 68 seed blocks, 26 passages
+INFO pipeline: CMS_1848_F: coverage check passed (every seed block lies inside a candidate passage)
+INFO pipeline: CMS_1848_F: 2607 hits, 114 seed blocks, 85 passages
